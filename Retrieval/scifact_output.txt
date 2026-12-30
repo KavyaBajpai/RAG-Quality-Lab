@@ -1,0 +1,47 @@
+﻿5183 documents, 300 test questions
+
+Embedding documents 0..5183 (about an hour on the first run; it saves progress and can be resumed)
+   embedded 50/5183
+   embedded 550/5183
+   embedded 1050/5183
+   embedded 1550/5183
+   embedded 2050/5183
+   embedded 2550/5183
+   embedded 3050/5183
+   embedded 3550/5183
+   embedded 4050/5183
+   embedded 4550/5183
+   embedded 5050/5183
+FAISS index ready
+
+Example question 1: 0-dimensional biomaterials show inductive properties.
+   correct documents: 31715818
+   BM25     top 3: 10608397, 43385013, 40212412
+   Vector   top 3: 4346436, 14103509, 17388232
+   Hybrid   top 3: 40212412, 10607877, 3845894
+   MMR      top 3: 4346436, 10273147, 327319
+
+Example question 2: 1,000 genomes project enables mapping of genetic sequence variation consisting of rare variants with larger penetrance effects than common variants.
+   correct documents: 14717500
+   BM25     top 3: 14717500, 2739854, 3672261
+   Vector   top 3: 2739854, 23389795, 19058822
+   Hybrid   top 3: 2739854, 14717500, 23389795
+   MMR      top 3: 2739854, 13916484, 10944947
+
+Example question 3: 1/2000 in UK have abnormal PrP positivity.
+   correct documents: 13734012
+   BM25     top 3: 13734012, 18617259, 17333231
+   Vector   top 3: 13734012, 841371, 24276902
+   Hybrid   top 3: 13734012, 103007, 18617259
+   MMR      top 3: 13734012, 841371, 103007
+
+   25/300 questions done
+   50/300 questions done
+   75/300 questions done
+   100/300 questions done
+   125/300 questions done
+   150/300 questions done
+   175/300 questions done
+   200/300 questions done
+   225/300 questions done
+   250/300 questions done

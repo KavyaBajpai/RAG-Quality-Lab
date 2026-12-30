@@ -1,0 +1,2 @@
+[{"question": "Which planet is blue marble?", "type": "vague", "expected_sources": ["earth"], "answer_text": "blue marble"},
+{"question": "Which planet is blue marble?", "type": "vague", "expected_sources": ["earth"], "answer_text": "blue planet"}]

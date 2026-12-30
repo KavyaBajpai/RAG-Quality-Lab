@@ -1,0 +1,197 @@
+﻿1171 chunks from 10 articles
+
+Embedding all chunks (first run only, takes a minute or two)...
+   embedded 100/1171
+   embedded 150/1171
+   embedded 200/1171
+   embedded 250/1171
+   embedded 300/1171
+   embedded 350/1171
+   embedded 400/1171
+   embedded 450/1171
+   embedded 500/1171
+   embedded 550/1171
+   embedded 600/1171
+   embedded 650/1171
+   embedded 700/1171
+   embedded 750/1171
+   embedded 800/1171
+   embedded 850/1171
+   embedded 900/1171
+   embedded 950/1171
+   embedded 1000/1171
+   embedded 1050/1171
+   embedded 1100/1171
+   embedded 1150/1171
+   embedded 1171/1171
+Saved FAISS index
+
+==========================================================================================
+[keyword] Olympus Mons
+   expected: mars  (chunk must contain "Olympus Mons")
+==========================================================================================
+   BM25         ✓   top 4: mars, mars, mars, mars
+   Vector       ✓   top 4: mars, mars, moon, mars
+   Hybrid       ✓   top 4: mars, mars, mars, moon
+   MMR          ✓   top 4: mars, moon, mercury, neptune
+   Multi-query  ✓   top 4: mars, mars, mars, mercury
+
+==========================================================================================
+[keyword] Great Red Spot storm
+   expected: jupiter  (chunk must contain "Great Red Spot")
+==========================================================================================
+   BM25         ✓   top 4: neptune, jupiter, jupiter, jupiter
+   Vector       ✓   top 4: jupiter, jupiter, jupiter, neptune
+   Hybrid       ✓   top 4: jupiter, neptune, jupiter, jupiter
+   MMR          ✓   top 4: jupiter, jupiter, neptune, jupiter
+   Multi-query  ✓   top 4: jupiter, jupiter, neptune, jupiter
+
+==========================================================================================
+[keyword] Caloris basin
+   expected: mercury  (chunk must contain "Caloris")
+==========================================================================================
+   BM25         ✓   top 4: mercury, mercury, mercury, mercury
+   Vector       ✓   top 4: mercury, mercury, mercury, mercury
+   Hybrid       ✓   top 4: mercury, mercury, mercury, mercury
+   MMR          ✓   top 4: mercury, mercury, mercury, venus
+   Multi-query  ✓   top 4: mercury, mercury, mercury, mercury
+
+==========================================================================================
+[keyword] Theia impact
+   expected: moon, earth  (chunk must contain "Theia")
+==========================================================================================
+   BM25         ✓   top 4: moon, earth, moon, moon
+   Vector       ✗   top 4: jupiter, earth, moon, mercury
+   Hybrid       ✓   top 4: moon, jupiter, earth, earth
+   MMR          ✗   top 4: jupiter, jupiter, earth, earth
+   Multi-query  ✓   top 4: earth, jupiter, jupiter, moon
+
+==========================================================================================
+[keyword] Saturn hexagon
+   expected: saturn  (chunk must contain "hexagon")
+==========================================================================================
+   BM25         ✓   top 4: saturn, saturn, saturn, saturn
+   Vector       ✓   top 4: sun, saturn, saturn, saturn
+   Hybrid       ✓   top 4: saturn, sun, saturn, saturn
+   MMR          ✓   top 4: sun, saturn, saturn, saturn
+   Multi-query  ✓   top 4: saturn, saturn, sun, saturn
+
+==========================================================================================
+[paraphrase] Which planet's surface is hot enough to melt metal?
+   expected: venus  (chunk must contain "737 K")
+==========================================================================================
+   BM25         ✗   top 4: mercury, sun, neptune, mars
+   Vector       ✗   top 4: mars, mercury, mars, mercury
+   Hybrid       ✗   top 4: mercury, mars, sun, mercury
+   MMR          ✓   top 4: mars, mercury, sun, venus
+   Multi-query  ✗   top 4: mercury, mars, neptune, mercury
+
+==========================================================================================
+[paraphrase] What will happen to our star when it runs out of fuel?
+   expected: sun  (chunk must contain "red giant")
+==========================================================================================
+   BM25         ✓   top 4: sun, uranus, mercury, moon
+   Vector       ✓   top 4: sun, sun, sun, sun
+   Hybrid       ✓   top 4: sun, uranus, sun, mercury
+   MMR          ✓   top 4: sun, mars, mercury, sun
+   Multi-query  ✓   top 4: sun, sun, sun, sun
+
+==========================================================================================
+[paraphrase] How did Earth's natural satellite come into existence?
+   expected: moon, earth  (chunk must contain "Theia")
+==========================================================================================
+   BM25         ✗   top 4: mars, earth, earth, moon
+   Vector       ✗   top 4: earth, saturn, earth, earth
+   Hybrid       ✗   top 4: mars, earth, earth, saturn
+   MMR          ✗   top 4: earth, saturn, venus, earth
+   Multi-query  ✓   top 4: moon, moon, earth, earth
+
+==========================================================================================
+[paraphrase] Which planet is tipped over and spins on its side?
+   expected: uranus  (chunk must contain "axial tilt")
+==========================================================================================
+   BM25         ✗   top 4: moon, moon, venus, moon
+   Vector       ✓   top 4: mercury, neptune, uranus, uranus
+   Hybrid       ✗   top 4: moon, mercury, moon, neptune
+   MMR          ✗   top 4: mercury, neptune, mars, neptune
+   Multi-query  ✓   top 4: uranus, neptune, uranus, jupiter
+
+==========================================================================================
+[paraphrase] How long is it from one sunrise to the next on the smallest planet?
+   expected: mercury  (chunk must contain "176 Earth days")
+==========================================================================================
+   BM25         ✓   top 4: mercury, venus, mercury, venus
+   Vector       ✗   top 4: earth, venus, venus, venus
+   Hybrid       ✓   top 4: venus, mercury, earth, mercury
+   MMR          ✗   top 4: earth, mercury, neptune, venus
+   Multi-query  ✗   top 4: venus, venus, venus, earth
+
+==========================================================================================
+[paraphrase] Does the eighth planet have a huge storm like the one on the biggest planet?
+   expected: neptune  (chunk must contain "Great Dark Spot")
+==========================================================================================
+   BM25         ✓   top 4: saturn, neptune, mars, mars
+   Vector       ✓   top 4: neptune, saturn, neptune, neptune
+   Hybrid       ✓   top 4: neptune, saturn, neptune, saturn
+   MMR          ✗   top 4: neptune, saturn, uranus, jupiter
+   Multi-query  ✓   top 4: neptune, neptune, saturn, jupiter
+
+==========================================================================================
+[hybrid] What did Cassini find in the plumes of Enceladus?
+   expected: saturn  (chunk must contain "Enceladus")
+==========================================================================================
+   BM25         ✓   top 4: saturn, saturn, saturn, earth
+   Vector       ✓   top 4: saturn, saturn, saturn, saturn
+   Hybrid       ✓   top 4: saturn, saturn, saturn, saturn
+   MMR          ✓   top 4: saturn, saturn, mercury, jupiter
+   Multi-query  ✓   top 4: saturn, saturn, saturn, saturn
+
+==========================================================================================
+[hybrid] Why does Venus spin backwards?
+   expected: venus  (chunk must contain "retrograde rotation")
+==========================================================================================
+   BM25         ✓   top 4: venus, mars, mercury, venus
+   Vector       ✓   top 4: venus, venus, venus, venus
+   Hybrid       ✓   top 4: venus, mars, venus, mercury
+   MMR          ✗   top 4: venus, neptune, venus, venus
+   Multi-query  ✓   top 4: venus, venus, venus, venus
+
+==========================================================================================
+[broad] Which planets have rings?
+   expected: saturn, jupiter, uranus, neptune  (chunk must contain "ring")
+==========================================================================================
+   BM25         ✓   top 4: uranus, uranus, saturn, neptune   (found 3/4 expected articles)
+   Vector       ✓   top 4: saturn, jupiter, neptune, neptune   (found 3/4 expected articles)
+   Hybrid       ✓   top 4: uranus, saturn, uranus, jupiter   (found 3/4 expected articles)
+   MMR          ✓   top 4: saturn, uranus, neptune, jupiter   (found 4/4 expected articles)
+   Multi-query  ✓   top 4: saturn, neptune, jupiter, neptune   (found 3/4 expected articles)
+
+==========================================================================================
+[broad] Where else in the Solar System could there be liquid water?
+   expected: mars, saturn, jupiter, earth  (chunk must contain "water")
+==========================================================================================
+   BM25         ✓   top 4: moon, uranus, earth, mercury   (found 1/4 expected articles)
+   Vector       ✓   top 4: earth, moon, mars, saturn   (found 3/4 expected articles)
+   Hybrid       ✓   top 4: moon, earth, uranus, mars   (found 2/4 expected articles)
+   MMR          ✓   top 4: earth, saturn, mars, saturn   (found 3/4 expected articles)
+   Multi-query  ✓   top 4: earth, moon, mars, mars   (found 2/4 expected articles)
+
+==========================================================================================
+[vague] Could anything live out there?
+   expected: mars, saturn, jupiter, venus  (chunk must contain "habitab")
+==========================================================================================
+   BM25         ✗   top 4: venus, mercury, mercury, uranus   (found 1/4 expected articles)
+   Vector       ✗   top 4: earth, earth, earth, moon   (found 0/4 expected articles)
+   Hybrid       ✗   top 4: venus, earth, mercury, earth   (found 1/4 expected articles)
+   MMR          ✗   top 4: earth, venus, earth, moon   (found 1/4 expected articles)
+   Multi-query  ✗   top 4: earth, earth, earth, venus   (found 1/4 expected articles)
+
+==========================================================================================
+SUMMARY: hits per question type
+==========================================================================================
+                   keyword (5)  paraphrase (6)      hybrid (2)       broad (2)       vague (1)     TOTAL
+BM25                         5               3               2               2               0     12/16
+Vector                       4               3               2               2               0     11/16
+Hybrid                       5               3               2               2               0     12/16
+MMR                          4               2               1               2               0      9/16
+Multi-query                  5               4               2               2               0     13/16

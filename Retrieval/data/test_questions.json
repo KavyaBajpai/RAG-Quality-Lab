@@ -1,0 +1,23 @@
+[
+  {"question": "Olympus Mons", "type": "keyword", "expected_sources": ["mars"], "answer_text": "Olympus Mons"},
+  {"question": "Great Red Spot storm", "type": "keyword", "expected_sources": ["jupiter"], "answer_text": "Great Red Spot"},
+  {"question": "Caloris basin", "type": "keyword", "expected_sources": ["mercury"], "answer_text": "Caloris"},
+  {"question": "Theia impact", "type": "keyword", "expected_sources": ["moon", "earth"], "answer_text": "Theia"},
+  {"question": "Saturn hexagon", "type": "keyword", "expected_sources": ["saturn"], "answer_text": "hexagon"},
+
+  {"question": "Which planet's surface is hot enough to melt metal?", "type": "paraphrase", "expected_sources": ["venus"], "answer_text": "737 K"},
+  {"question": "What will happen to our star when it runs out of fuel?", "type": "paraphrase", "expected_sources": ["sun"], "answer_text": "red giant"},
+  {"question": "How did Earth's natural satellite come into existence?", "type": "paraphrase", "expected_sources": ["moon", "earth"], "answer_text": "Theia"},
+  {"question": "Which planet is tipped over and spins on its side?", "type": "paraphrase", "expected_sources": ["uranus"], "answer_text": "axial tilt"},
+  {"question": "How long is it from one sunrise to the next on the smallest planet?", "type": "paraphrase", "expected_sources": ["mercury"], "answer_text": "176 Earth days"},
+  {"question": "Does the eighth planet have a huge storm like the one on the biggest planet?", "type": "paraphrase", "expected_sources": ["neptune"], "answer_text": "Great Dark Spot"},
+
+  {"question": "What did Cassini find in the plumes of Enceladus?", "type": "hybrid", "expected_sources": ["saturn"], "answer_text": "Enceladus"},
+  {"question": "Why does Venus spin backwards?", "type": "hybrid", "expected_sources": ["venus"], "answer_text": "retrograde rotation"},
+
+  {"question": "Which planets have rings?", "type": "broad", "expected_sources": ["saturn", "jupiter", "uranus", "neptune"], "answer_text": "ring"},
+  {"question": "Where else in the Solar System could there be liquid water?", "type": "broad", "expected_sources": ["mars", "saturn", "jupiter", "earth"], "answer_text": "water"},
+
+  {"question": "Could anything live out there?", "type": "vague", "expected_sources": ["mars", "saturn", "jupiter", "venus"], "answer_text": "habitab"},
+  {"question": "Which planet is blue marble?", "type": "vague", "expected_sources": ["earth"], "answer_text": "blue marble"}
+]
