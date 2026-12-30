@@ -45,7 +45,7 @@ ANSWER_SECONDS = 2
 JUDGE_SECONDS = 1
 ALLOW_BUILD = True
 MAX_UPLOAD_CHARS = 100000
-GROQ_MODEL = "llama-3.3-70b-versatile"
+GROQ_MODEL = "openai/gpt-oss-120b"
 EMBED_MODEL = "nomic-ai/nomic-embed-text-v1.5"
 EMBED_CACHE = Path(__file__).parent.parent / ".fastembed_cache"
 
@@ -657,7 +657,9 @@ def generate_answer(question, result_ids, dataset_key):
     else:
         chain = solar_chain
     try:
-        return chain.invoke({"context": context, "question": question})
+        answer = chain.invoke({"context": context, "question": question})
+        # some models write non-breaking spaces, which would break the answer_text match
+        return answer.replace("\u202f", " ").replace("\xa0", " ")
     except Exception:
         # return "(llama3.2 did not answer within the time limit)"
         return "(The LLM did not answer. The free Groq limit may be used up for now: try again in a minute.)"
